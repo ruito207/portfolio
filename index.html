@@ -3,88 +3,167 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>鈴木 瑠依人 / Ruito Suzuki</title>
+<title>鈴木 瑠依人 | Ruito Suzuki</title>
 <meta name="description" content="国士舘大学理工学部。LLMの迎合性研究と、学生団体Litelligenceでの情報教育活動。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
   :root {
     --navy: #1b3a5c;
+    --accent: #2e6da4;
     --text: #222;
     --gray: #666;
-    --line: #ddd;
+    --line: #e3e3e3;
     --bg: #fff;
+    --card: #f7f9fb;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body {
     font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
     color: var(--text);
     background: var(--bg);
-    line-height: 1.8;
+    line-height: 1.85;
     font-size: 16px;
   }
-  .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  .container { max-width: 840px; margin: 0 auto; padding: 0 24px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid #c3d4e6; }
+  a:hover { border-bottom-color: var(--accent); }
 
-  header {
-    border-top: 6px solid var(--navy);
-    padding: 56px 0 40px;
-  }
+  header { padding: 64px 0 8px; }
   header .affiliation { color: var(--gray); font-size: 0.9rem; }
-  header h1 { font-size: 2.4rem; font-weight: 700; letter-spacing: 0.04em; margin: 6px 0 2px; }
-  header h1 .romaji { font-size: 1.05rem; font-weight: 400; color: var(--gray); margin-left: 14px; letter-spacing: 0.02em; }
-  header .role { color: var(--navy); font-weight: 700; font-size: 1.05rem; margin-top: 8px; }
-  header .tagline { margin-top: 18px; color: var(--text); }
-
-  section { padding: 34px 0 6px; }
-  section h2 {
-    font-size: 1.15rem;
-    color: var(--navy);
-    border-bottom: 2px solid var(--navy);
-    padding-bottom: 6px;
-    margin-bottom: 18px;
-    letter-spacing: 0.05em;
+  header h1 { font-size: 2.5rem; font-weight: 700; letter-spacing: 0.04em; margin: 4px 0 0; }
+  header h1 .romaji {
+    font-family: "Inter", sans-serif;
+    font-size: 1.1rem; font-weight: 600; color: var(--gray);
+    margin-left: 16px; letter-spacing: 0.02em;
   }
-  section h2 .en {
-    font-size: 0.75rem;
-    color: var(--gray);
-    font-weight: 500;
-    letter-spacing: 0.18em;
-    margin-left: 10px;
-    text-transform: uppercase;
+  header .role { color: var(--navy); font-weight: 700; margin-top: 6px; }
+
+  section { padding: 44px 0 4px; }
+  section > h2 {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    font-size: 1.5rem; font-weight: 800; color: var(--navy);
+    letter-spacing: 0.02em; margin-bottom: 20px;
+  }
+  section > h2 .jp {
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 0.85rem; font-weight: 500; color: var(--gray);
+    margin-left: 12px; letter-spacing: 0.1em;
   }
   section p { margin-bottom: 12px; }
+  .lead { font-size: 1.05rem; }
 
-  .item { margin-bottom: 22px; }
-  .item h3 { font-size: 1.02rem; font-weight: 700; margin-bottom: 4px; }
-  .item .meta { color: var(--gray); font-size: 0.88rem; margin-bottom: 6px; }
-  .item p { margin-bottom: 6px; }
+  .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 24px 0 8px; }
+  .pillar {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--navy);
+    border-radius: 6px;
+    padding: 18px;
+  }
+  .pillar h3 { font-size: 1rem; color: var(--navy); margin-bottom: 8px; }
+  .pillar p { font-size: 0.92rem; margin: 0; }
+
+  .ethics {
+    margin-top: 20px;
+    padding: 14px 18px;
+    border-left: 3px solid var(--navy);
+    background: var(--card);
+    font-size: 0.94rem;
+  }
+
+  .card {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 26px 28px;
+    margin-bottom: 20px;
+  }
+  .card h3 { font-size: 1.2rem; margin-bottom: 10px; }
+  .badge {
+    display: inline-block;
+    font-family: "Inter", sans-serif;
+    font-size: 0.68rem; font-weight: 800; letter-spacing: 0.14em;
+    color: #fff; background: var(--navy);
+    border-radius: 3px; padding: 2px 8px;
+    vertical-align: 2px; margin-left: 10px;
+  }
+  .badge.light { background: #fff; color: var(--navy); border: 1px solid var(--navy); }
+  .card h4 {
+    font-family: "Inter", "Noto Sans JP", sans-serif;
+    font-size: 0.85rem; font-weight: 800; letter-spacing: 0.08em;
+    color: var(--navy); margin: 20px 0 8px;
+  }
+  .card ul { padding-left: 1.3em; }
+  .card li { margin-bottom: 6px; }
+  .meta { color: var(--gray); font-size: 0.9rem; }
+
+  .timeline { list-style: none; }
+  .timeline > li {
+    position: relative;
+    padding: 0 0 26px 26px;
+    border-left: 2px solid var(--line);
+  }
+  .timeline > li:last-child { padding-bottom: 4px; }
+  .timeline > li::before {
+    content: "";
+    position: absolute; left: -7px; top: 8px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: #fff; border: 3px solid var(--navy);
+  }
+
+  .timeline > li.current::before {
+    background: #e53935;
+    border-color: #e53935;
+    animation: pulse-dot 1.6s ease-in-out infinite;
+  }
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(229, 57, 53, 0.45); opacity: 1; }
+    50% { box-shadow: 0 0 0 8px rgba(229, 57, 53, 0); opacity: 0.55; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .timeline > li.current::before { animation: none; }
+  }
+  .timeline .date {
+    font-family: "Inter", sans-serif;
+    color: var(--gray); font-size: 0.88rem; font-weight: 600;
+  }
+  .timeline h3 { font-size: 1.05rem; margin: 2px 0 6px; }
+  .timeline p { margin-bottom: 6px; }
+
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+  .tags li {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 3px 14px;
+    font-size: 0.9rem;
+  }
 
   ul.plain { list-style: none; }
-  ul.plain li { padding: 5px 0; border-bottom: 1px solid var(--line); }
+  ul.plain li { padding: 6px 0; border-bottom: 1px solid var(--line); }
   ul.plain li:last-child { border-bottom: none; }
-  ul.plain .year { color: var(--gray); font-size: 0.88rem; margin-right: 12px; }
-
-  a { color: var(--navy); text-decoration: none; border-bottom: 1px solid #b9c8d8; }
-  a:hover { border-bottom-color: var(--navy); }
+  ul.plain .when { color: var(--gray); font-size: 0.88rem; margin-left: 10px; }
 
   .links { list-style: none; }
-  .links li { padding: 5px 0; }
-  .links .label { display: inline-block; width: 110px; color: var(--gray); font-size: 0.9rem; }
+  .links li { padding: 6px 0; }
+  .links .label { display: inline-block; width: 120px; color: var(--gray); font-size: 0.9rem; }
 
   footer {
-    margin-top: 56px;
-    padding: 24px 0 40px;
+    margin-top: 64px;
+    padding: 24px 0 44px;
     border-top: 1px solid var(--line);
     color: var(--gray);
     font-size: 0.85rem;
   }
 
-  @media (max-width: 560px) {
-    header { padding: 40px 0 28px; }
+  @media (max-width: 640px) {
+    header { padding-top: 44px; }
     header h1 { font-size: 1.9rem; }
     header h1 .romaji { display: block; margin: 2px 0 0; }
-    .links .label { width: 90px; }
+    .pillars { grid-template-columns: 1fr; }
+    .card { padding: 20px; }
+    .links .label { width: 96px; }
   }
 </style>
 </head>
@@ -92,62 +171,135 @@
 <div class="container">
 
   <header>
-    <p class="affiliation">国士舘大学 理工学部 理工学科 電子情報学系</p>
+    <p class="affiliation">国士舘大学 理工学部 理工学科 電子情報学系 2年</p>
+    <p class="affiliation">学生団体Litelligence 代表</p>
     <h1>鈴木 瑠依人<span class="romaji">Ruito Suzuki</span></h1>
-    <p class="role">学生団体 Litelligence 代表</p>
-    <p class="tagline">大規模言語モデル（LLM）の振る舞いを測る研究と、高校への出張授業を通じた情報教育に取り組んでいます。</p>
+    <h3>本サイトは公開予定(2027年)のため、一部事実と異なる記載となっている部分があります。ご了承ください。</h3>
   </header>
 
   <section>
-    <h2>研究<span class="en">Research</span></h2>
-    <div class="item">
-      <h3>大規模言語モデルの迎合性の定量化</h3>
-      <p class="meta">情報処理学会 第89回全国大会 学生セッション発表（2027年3月）</p>
-      <p>LLMが社会的圧力（専門家の割合の提示、再確認、多数派の主張、断定）によって正しい答えを変えてしまう「迎合性」を、4モデル・2データセット、約25万回の試行で測定しました。同一モデル内で推論の有無を切り替えることで、推論が対話的な圧力への迎合を抑える一方、断定型の圧力では逆に迎合が強まる場合があることを示しています。</p>
+    <h2>About</h2>
+    <p class="lead">大規模言語モデル（LLM）の振る舞いを測る研究と、高校への出張授業を通じた情報教育に取り組んでいます。AIが「なぜ間違えるのか」「なぜ流されるのか」を定量的に捉え、それを次の世代に伝えることが活動の軸です。</p>
+
+    <div class="pillars">
+      <div class="pillar">
+        <h3>AIの振る舞いを測る</h3>
+        <p>LLMが社会的圧力によって正しい答えを変えてしまう「迎合性」を定量的に評価しています。</p>
+      </div>
+      <div class="pillar">
+        <h3>伝える・教える</h3>
+        <p>学生団体Litelligenceの代表として、都内高校へ情報科・公共科の出張授業を行っています。ハルシネーションや同調圧力をテーマに、AIとの向き合い方を高校生と一緒に考えます。</p>
+      </div>
+      <div class="pillar">
+        <h3>使える形にする</h3>
+        <p>アプリ開発や技術記事の執筆など、学んだことを動くもの・読めるものにすることを大切にしています。</p>
+      </div>
+    </div>
+
+    <p class="ethics">研究・開発・教育活動において公衆の安全・健康・福利を最優先とし、技術者倫理と法令・契約を守り、秘密情報を適切に管理します。</p>
+  </section>
+
+  <section>
+    <h2>Research</h2>
+    <div class="card">
+      <h3>大規模言語モデルの迎合性の定量化<span class="badge">IN PROGRESS</span></h3>
+      <p>LLMが社会的圧力によって正しい答えを変えてしまう「迎合性」について、定量的な評価を行っています。研究の詳細は、学会発表後に公開予定です。</p>
+
+      <h4>Presentations</h4>
+      <ul>
+        <li>情報処理学会 第89回全国大会 学生セッション（2027年3月、名古屋）発表予定</li>
+      </ul>
     </div>
   </section>
 
   <section>
-    <h2>活動<span class="en">Activities</span></h2>
-    <div class="item">
-      <h3>学生団体 Litelligence 代表</h3>
-      <p class="meta">サイバーセキュリティと情報教育の啓発活動</p>
-      <p>都内高校への情報科・公共科の出張授業を企画・実施しています。生成AIのハルシネーションや同調圧力をテーマに、高校生がAIとどう向き合うかを考える授業を行っています（東京都立八王子北高等学校、2026年12月）。</p>
-    </div>
-    <div class="item">
-      <h3>技術記事の執筆</h3>
-      <p>サイバーセキュリティに関する注意喚起や技術解説を note で公開しています。</p>
-    </div>
-  </section>
-
-  <section>
-    <h2>受賞・資格<span class="en">Awards &amp; Qualifications</span></h2>
-    <ul class="plain">
-      <li><span class="year">2024</span>東京都教育委員会主催 モバイルアプリコンテスト 銅賞（「NFC for Car」）</li>
-      <li>基本情報技術者試験 合格</li>
-      <li>Javaプログラミング能力認定試験 2級</li>
+    <h2>Experience</h2>
+    <ul class="timeline">
+      <li class="current">
+        <p class="date">2025.04 — 現在</p>
+        <h3>学生団体 Litelligence 代表</h3>
+        <p>情報教育の啓発を目的とする学生団体を率い、都内高校への出張授業の企画・実施や、技術記事の公開を行っています。2026年12月には母校である東京都立八王子北高等学校で、情報科・公共科の出張授業を実施しました。</p>
+      </li>
+      <li class="current">
+        <p class="date">2022.06 — 現在</p>
+        <h3>大手レジャー施設 アルバイトリーダー</h3>
+        <p>現場スタッフの取りまとめと新人教育を担当しています。</p>
+      </li>
     </ul>
   </section>
 
   <section>
-    <h2>経験<span class="en">Experience</span></h2>
-    <div class="item">
-      <h3>大手レジャー施設 アルバイトリーダー</h3>
-      <p>現場スタッフの取りまとめと新人教育を担当しています。</p>
+    <h2>Works</h2>
+    <div class="card">
+      <h3>NFC for Car<span class="badge light">AWARD</span></h3>
+      <p>自動車事故発生時、車載NFCにタッチすることで緊急通報・周囲への通知送信を行い、死亡事故減少を目的として開発しました。</p>
+      <p>本アプリは、東京都教育委員会が主催するモバイルアプリコンテスト2024で銅賞を受賞しました。</p>
     </div>
   </section>
 
   <section>
-    <h2>リンク・連絡先<span class="en">Links &amp; Contact</span></h2>
+    <h2>Skills</h2>
+    <h4 style="font-family:Inter,sans-serif;font-size:0.85rem;font-weight:800;letter-spacing:0.08em;color:var(--navy);margin-bottom:10px;">Tools</h4>
+    <ul class="tags">
+      <li>Java</li>
+      <li>Python</li>
+      <li>生成AI</li>
+    </ul>
+
+    <h4 style="font-family:Inter,sans-serif;font-size:0.85rem;font-weight:800;letter-spacing:0.08em;color:var(--navy);margin:22px 0 6px;">Qualifications</h4>
+    <ul class="plain">
+      <li>基本情報技術者試験 合格<span class="when">2026</span></li>
+      <li>普通自動車第一種免許<span class="when">2025</span></li>
+      <li>Javaプログラミング能力認定試験 2級 合格<span class="when">2024</span></li>
+      <li>普通自動二輪車免許<span class="when">2023</span></li>
+    </ul>
+
+    <h4 style="font-family:Inter,sans-serif;font-size:0.85rem;font-weight:800;letter-spacing:0.08em;color:var(--navy);margin:22px 0 6px;">Award</h4>
+    <ul class="plain">
+      <li>東京都教育委員会主催 モバイルアプリコンテスト2024 銅賞<span class="when">2025</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li class="current">
+        <p class="date">2025.04 —</p>
+        <h3>国士舘大学 理工学部 理工学科 電子情報学系</h3>
+        <p>情報工学専攻、AI・データサイエンス副専攻</p>
+      </li>
+      <li>
+        <p class="date">2022.04 — 2025.03</p>
+        <h3>東京都立八王子北高等学校</h3>
+        <p>総合的な探究の時間で、AED MAPアプリ開発、文化祭でのモバイルオーダーアプリの開発などを行いました。</p>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Conference</h2>
+    <p>情報処理学会 (ジュニア会員)</p>
+    <p>人工知能学会 (学生会員)</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>お仕事・研究・開発についてのご連絡は、こちらまでお願いします。</p>
+    <ul class="links">
+      <li><span class="label">E-mail(大学)</span>s53a155p[at]kokushikan.ac.jp</li>
+      <li><span class="label">E-mail(個人)</span>contact[at]ruito.net</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Link</h2>
     <ul class="links">
       <li><span class="label">Litelligence</span><a href="https://litelligence.net/">litelligence.net</a></li>
-      <li><span class="label">note</span><a href="https://note.com/ruito207">note.com/ruito207</a></li>
-      <li><span class="label">E-mail</span>s53a155p [at] kokushikan.ac.jp</li>
     </ul>
   </section>
 
   <footer>
-    <p>&copy; 2026 Ruito Suzuki</p>
+    <p>&copy; 2026-2027 Ruito Suzuki</p>
   </footer>
 
 </div>
